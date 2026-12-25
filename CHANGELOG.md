@@ -12,6 +12,16 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning: [SemVer](https://semver.org/spec/v2.0.0.html); pre-1.0
 breaking changes bump the `x` in `0.x.y`.
 
+## 0.8.1 — 2026-12-25
+
+### Changed
+
+- **Relicensed from `GPL-3.0-or-later` to dual `Apache-2.0 OR MIT`** (#428).
+  `Cargo.toml`, `README.md`, and the repository license files
+  (`LICENSE-APACHE`, `LICENSE-MIT`) now carry the dual Apache-2.0 / MIT
+  license. No source line, public API, dependency version, or runtime
+  behaviour changes.
+
 ## 0.8.0 — 2026-11-05
 
 **Breaking**, on one count: the public dependency `mediaframe` crosses

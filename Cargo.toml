@@ -1,6 +1,6 @@
 [package]
 name = "pixon"
-version = "0.8.0"
+version = "0.9.0"
 edition = "2024"
 repository = "https://github.com/findit-studio/pixon"
 homepage = "https://github.com/findit-studio/pixon"
@@ -10,7 +10,7 @@ description = "SIMD-dispatched color conversion for the FFmpeg AVPixelFormat spa
 keywords = ["color-conversion", "yuv", "rgb", "simd", "video"]
 categories = ["multimedia", "multimedia::video", "multimedia::images", "no-std", "no-std::no-alloc"]
 license = "Apache-2.0 OR MIT"
-rust-version = "1.95.0"
+rust-version = "1.100.0"
 exclude = ["src/resample/pil_goldens.rs"]
 
 [lib]
@@ -410,7 +410,7 @@ derive_more = { version = "2", default-features = false, features = ["display", 
 half = { version = "2", default-features = false }
 thiserror = { version = "2", default-features = false }
 libm = { version = "0.2", optional = true }
-mediaframe = { version = "0.13", default-features = false }
+mediaframe = { version = "0.14", default-features = false }
 
 [dev-dependencies]
 tempfile = "3"

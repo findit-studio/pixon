@@ -12,6 +12,32 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning: [SemVer](https://semver.org/spec/v2.0.0.html); pre-1.0
 breaking changes bump the `x` in `0.x.y`.
 
+## 0.9.0 — 2026-12-25
+
+**Breaking**, on two counts: the public dependency `mediaframe` crosses
+0.13 → 0.14 (replacing `smol-bytes` + `bytes` with `packvec` 0.2 in its
+open vocabularies), and the MSRV moves from 1.95.0 to 1.100.0. Also
+relicensed to dual `Apache-2.0 OR MIT`. No pixon-authored source line or
+API changes shape or behavior in this release.
+
+### Changed
+
+- **`mediaframe` 0.13 → 0.14 (and `packvec` 0.2, one level down).**
+  `mediaframe` 0.14 replaces `smol-bytes` + `bytes` with `packvec` 0.2
+  for the `Other(...)` escape payload (`packvec::Utf8Bytes`) on the
+  open vocabularies pixon re-exports (`PixelFormat` and the `color`
+  vocabulary among them, present when `alloc` is on). Because
+  `mediaframe`'s types are part of pixon's public API, a caller holding
+  a `mediaframe` 0.13 value no longer type-checks against this release.
+- **MSRV 1.95.0 → 1.100.0.** Required by `mediaframe` 0.14 / `packvec`
+  0.2 for `core::alloc::Allocator`.
+- **Relicensed from `GPL-3.0-or-later` to dual `Apache-2.0 OR MIT`**
+  (#428). `Cargo.toml`, `README.md`, and the repository license files
+  (`LICENSE-APACHE`, `LICENSE-MIT`) now carry the dual Apache-2.0 / MIT
+  license.
+
+No source line changed.
+
 ## 0.8.0 — 2026-11-05
 
 **Breaking**, on one count: the public dependency `mediaframe` crosses

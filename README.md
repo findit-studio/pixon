@@ -133,7 +133,7 @@ happens, trading speed for colorimetric correctness:
 
 ```toml
 [dependencies]
-pixon = "0.8"
+pixon = "0.9"
 ```
 
 > **Renamed from `colconv`.** Everything through `colconv` 0.2.1 was published

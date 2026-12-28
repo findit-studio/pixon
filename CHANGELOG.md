@@ -12,6 +12,21 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning: [SemVer](https://semver.org/spec/v2.0.0.html); pre-1.0
 breaking changes bump the `x` in `0.x.y`.
 
+## 0.10.0 — 2026-12-28
+
+**Breaking:** the public dependency `mediaframe` crosses `0.14` → `0.15`
+(updating `packvec` `0.2` → `0.3` in its open vocabularies). No
+pixon-authored source line, feature gate, or MSRV (`1.100.0`) changes.
+
+### Changed
+
+- **`mediaframe` `0.14` → `0.15` (and `packvec` `0.2` → `0.3`, one level down).**
+  Because `mediaframe`'s types are part of pixon's public API (`PixelFormat`
+  and the `color` vocabulary among them), a caller holding a `mediaframe`
+  `0.14` value no longer type-checks against this release.
+
+No source line changed.
+
 ## 0.9.0 — 2026-12-25
 
 **Breaking**, on two counts: the public dependency `mediaframe` crosses
